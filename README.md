@@ -11,6 +11,5 @@ Welcome to my first repository! This project is a starting point for exploring a
 6. [License](#license)
 
 ## Description
-This repository contains the basic setup of my first app project. It is a learning experiment, and I'll continue to update it with new features and improvements.
-
+This repository serves as the foundation for my first app project. It's a learning experiment, and I'll be continuously adding new features and improvements as I progress
 ## Features
